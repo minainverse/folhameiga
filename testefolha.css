@@ -1,0 +1,76 @@
+/* Container principal */
+#rr_folha .rcontainer {
+  background-image: url("https://i.pinimg.com/736x/3a/4b/7c/3a4b7c123456.jpg"); /* link da imagem da folha de caderno */
+  background-size: cover;
+  background-repeat: repeat-y;
+  border: 2px solid #f4c2c2;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(255, 192, 203, 0.3);
+}
+
+/* Título */
+#rr_folha .rtitle {
+  text-align: center;
+  font-family: 'Georgia', cursive;
+  font-size: 26px;
+  color: #d66ba0;
+  margin-bottom: 15px;
+  position: relative;
+}
+#rr_folha .rtitle::before {
+  content: "✧";
+  position: absolute;
+  left: 10px;
+  top: 0;
+  color: #f4a9c8;
+}
+#rr_folha .rtitle::after {
+  content: "✧";
+  position: absolute;
+  right: 10px;
+  top: 0;
+  color: #f4a9c8;
+}
+
+/* Texto da narrativa */
+#rr_folha .rtxt {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+/* Rodapé */
+#rr_folha .rfooter {
+  display: flex;
+  gap: 20px;
+  border-top: 1px dashed #d8a1b0;
+  padding-top: 15px;
+}
+
+/* Caixa do GIF */
+#rr_folha .gifbox {
+  width: 150px;
+  height: 150px;
+  border: 1px solid #f4c2c2;
+  background-color: #fff0f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+
+/* Caixa da legenda */
+#rr_folha .legend {
+  flex-grow: 1;
+  background-color: #fffafc;
+  border: 1px solid #f4c2c2;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* Estilos das legendas */
+#rr_folha .fala { color: #d66ba0; font-weight: bold; }
+#rr_folha .pensamento { font-style: italic; color: #777; }
+#rr_folha .acao { color: #d66ba0; font-weight: bold; }
